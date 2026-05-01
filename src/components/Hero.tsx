@@ -27,27 +27,25 @@ export default function Hero() {
 
         <h1 className="mt-6 font-serif text-5xl leading-[1.1] tracking-tight text-ink md:text-6xl">
           Paste your GitHub repo.{' '}
-          <span className="text-orange">Get a public product link.</span>
+          <span className="text-orange">Get a public link.</span>
         </h1>
 
         <p className="mt-6 text-lg leading-relaxed text-muted">
-          Built for solo builders turning vibe-coded projects into real,
-          shareable products. Submit your GitHub link and we'll review, deploy,
-          and return a public domain link within 24 hours.
+          Submit your repo. We review and deploy it within 24 hours.
         </p>
 
         <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-ink">
           <span className="flex items-center gap-2">
             <CheckIcon />
-            No server setup
+            No setup
           </span>
           <span className="flex items-center gap-2">
             <CheckIcon />
-            No deployment maze
+            No config
           </span>
           <span className="flex items-center gap-2">
             <CheckIcon />
-            Live in 24 hours
+            Live in 24h
           </span>
         </div>
       </div>
@@ -118,10 +116,6 @@ function SubmitCard({
         </button>
       </form>
 
-      <p className="mt-3 text-center text-xs text-muted">
-        Paste a public GitHub repository link. No deployment config required.
-      </p>
-
       {/* 3-step mini flow */}
       <div className="mt-8 space-y-3 border-t border-border pt-6">
         {STEPS.map((s) => (
@@ -153,15 +147,13 @@ function SuccessCard() {
 
       <h2 className="text-xl font-semibold text-ink">Repo received</h2>
       <p className="mt-2 text-sm text-muted">
-        We'll review and deploy your project within 24 hours.
-        <br />
-        You'll receive a public domain link once it's ready.
+        We’ll review and deploy it within 24h.
       </p>
 
       <div className="mt-8 space-y-3 text-left">
         <StatusRow done label="GitHub link received" />
-        <StatusRow label="Review in progress" />
-        <StatusRow label="Deployment pending" />
+        <StatusRow label="Reviewing" />
+        <StatusRow label="Deploying" />
       </div>
     </div>
   )
@@ -202,7 +194,7 @@ function ClockIcon() {
 }
 
 const STEPS = [
-  { num: 1, text: 'Paste your GitHub repo link' },
-  { num: 2, text: 'We review & deploy within 24h' },
-  { num: 3, text: 'Receive your public product link' },
+  { num: 1, text: 'Paste your GitHub repo' },
+  { num: 2, text: 'We deploy it within 24h' },
+  { num: 3, text: 'Get a public link' },
 ]

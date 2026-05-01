@@ -3,20 +3,16 @@ import { useFadeIn } from '../hooks/useFadeIn'
 
 const ITEMS = [
   {
-    q: 'Do I need to buy a domain?',
-    a: 'No. During the demo phase we provide a public domain link for your project at no cost.',
+    q: 'Do I need a domain?',
+    a: 'No. We provide a public link.',
   },
   {
-    q: 'What happens during the 24 hours?',
-    a: 'We run a basic review, check your project can build and run, handle deployment, and return an accessible link.',
+    q: 'What happens in 24h?',
+    a: 'We review, build, deploy, and send back a link.',
   },
   {
-    q: 'What kind of projects are supported?',
-    a: 'We prioritize standard web projects — Next.js, React, Vue, static sites, and similar frameworks.',
-  },
-  {
-    q: 'What do I need to do after submitting?',
-    a: "Just wait for the result. If your project is missing build information we'll reach out with guidance.",
+    q: 'What projects work?',
+    a: 'Standard web apps: Next.js, React, Vue, static sites.',
   },
 ]
 
@@ -28,7 +24,7 @@ export default function FAQ() {
     <section className="py-24">
       <div ref={ref} className="fade-in-section mx-auto max-w-2xl px-6">
         <h2 className="text-center font-serif text-4xl tracking-tight text-ink">
-          Frequently asked questions
+          FAQ
         </h2>
 
         <div className="mt-12 divide-y divide-border">
